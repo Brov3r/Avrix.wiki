@@ -12,7 +12,7 @@ We also highly recommend that you familiarize yourself with these resources, the
 
 # Content
 - [Beginning](https://github.com/Brov3r/Avrix/wiki/Beginning)
-- [Using events](./UsingEvents.md)
+- [Using events](https://github.com/Brov3r/Avrix/wiki/Using-events)
 - [Console/Server commands](./CreateCommands.md)
 - [Configuration files](./Configs.md)
 - [Services](./Services.md)
