@@ -11,7 +11,7 @@ We also highly recommend that you familiarize yourself with these resources, the
 -   [Avrix Events](https://brov3r.github.io/Avrix/com/avrix/events/package-summary.html)
 
 # Content
-- [Beginning](./Beginning.md)
+- [Beginning](https://github.com/Brov3r/Avrix/wiki/Beginning)
 - [Using events](./UsingEvents.md)
 - [Console/Server commands](./CreateCommands.md)
 - [Configuration files](./Configs.md)
