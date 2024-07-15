@@ -14,6 +14,6 @@ We also highly recommend that you familiarize yourself with these resources, the
 - [Beginning](https://github.com/Brov3r/Avrix/wiki/Beginning)
 - [Using events](https://github.com/Brov3r/Avrix/wiki/Using-events)
 - [Console/Server commands](https://github.com/Brov3r/Avrix/wiki/Console-Server-commands)
-- [Configuration files](./Configs.md)
+- [Configuration files](https://github.com/Brov3r/Avrix/wiki/Configuration-files)
 - [Services](./Services.md)
 - [Compilation](./Compilation.md)
