@@ -160,7 +160,7 @@ After completing all the steps described above, you can start writing a plugin.
 
 ## Entry points
 
-Client and server entry points should **always** inherit from `Plugin` in the Flux Loader package. Approximate view of the entry point:
+Client and server entry points should **always** inherit from `Plugin` in the Avrix package. Approximate view of the entry point:
 ```java
 /**
  * Main entry point of the example plugin
