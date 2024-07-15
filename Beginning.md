@@ -125,6 +125,8 @@ where:
 
 `license` - project license.
 
+`environment` - the environment for which the plugin is intended (client, server or both).
+
 `entrypoints` - a list of entry points, there may be several. Each class must be extended from the Avrix `Plugin` class.
 
 `patches` - a list of patches (they make changes to game files). Extends the `ClassTransformer` class from the Avrix package.
