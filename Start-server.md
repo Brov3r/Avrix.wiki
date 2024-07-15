@@ -2,7 +2,7 @@
 
 To start the server, you need to pre-install [JDK 17 or higher](https://www.oracle.com/java/technologies/downloads/). Without it, the server or the game will not be able to start properly.
 
-Each launch takes place through startup scripts: `bat` (Windows) and `.sh` (Linux). You can download them on the [releases page](https://github.com/Brov3r/Avrix/releases )
+Each launch takes place through startup scripts: `.bat` (Windows) and `.sh` (Linux). You can download them on the [releases page](https://github.com/Brov3r/Avrix/releases )
 
 **IMPORTANT!** The startup script and `Avrix-Core-x-x-x.jar` must be located together and in the root folder of the game/server. As a rule, the script does not change (except for necessary updates), when a new version is released, it is enough to simply replace `Avrix-Core'.
 
