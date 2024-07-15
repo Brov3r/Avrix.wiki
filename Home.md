@@ -1,0 +1,19 @@
+# Wiki
+
+Writing mods for any game can be a challenging task for beginners, especially without proper documentation. If you decide to start expanding the capabilities of Project Zomboid, we will try to help you with this. First of all, we recommend reading [the basics](https://github.com/cocolabs/pz-modding-guide#writing-code) on writing modifications.
+
+Avrix provides many more features than it might seem at first glance. You can familiarize yourself with all internal processes through the source code, and you can find [example plugin](https://github.com/Brov3r/Avrix/tree/main/example-plugin) in the github repository.
+
+We also highly recommend that you familiarize yourself with these resources, they will greatly help you understand the logic of the game:
+-   [Project Zomboid Java Doc](https://zomboid-javadoc.com/)
+-   [Project Zomboid Events](https://pzwiki.net/wiki/Lua_Events)
+-   [Avrix Java Doc](https://brov3r.github.io/Avrix/)
+-   [Avrix Events](https://brov3r.github.io/Avrix/com/avrix/events/package-summary.html)
+
+# Content
+- [Beginning](./Beginning.md)
+- [Using events](./UsingEvents.md)
+- [Console/Server commands](./CreateCommands.md)
+- [Configuration files](./Configs.md)
+- [Services](./Services.md)
+- [Compilation](./Compilation.md)
