@@ -58,7 +58,7 @@ public class Main extends Plugin {
         testConfig.save(); // Saving the config to the config directory
 
         System.out.println("[$] config.yml: " + getDefaultConfig().getString("message")); // Output: [$] config.yml: Welcome!
-        System.out.println("[$] anotherConfig.yml new key: " + anotherConfig.getString("example")); // Output: [$] another_config.yml: Test example!
+        System.out.println("[$] anotherConfig.yml: " + anotherConfig.getString("example")); // Output: [$] another_config.yml: Test example!
 
         getDefaultConfig().setString("test", "Hello!"); // Updating the text value using the 'test' key or creating a key with a new value
         getDefaultConfig().save(); // Saving the config to the config directory
