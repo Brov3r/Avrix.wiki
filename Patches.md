@@ -16,7 +16,7 @@ public class PatchGameServer extends ClassTransformer {
      * It is necessary to specify the constructor without arguments.
      */
     public PatchGameServer() {
-        super("zombie.network.GameServer");
+        super("zombie.network.GameServer"); // the full name of the class being modified
     }
 
     /**
