@@ -18,3 +18,4 @@ We also highly recommend that you familiarize yourself with these resources, the
 - [Configuration files](https://github.com/Brov3r/Avrix/wiki/Configuration-files)
 - [Services](https://github.com/Brov3r/Avrix/wiki/Services)
 - [Compilation](https://github.com/Brov3r/Avrix/wiki/Compilation)
+- [Start server](https://github.com/Brov3r/Avrix/wiki/Start-server)
