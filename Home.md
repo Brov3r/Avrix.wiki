@@ -13,7 +13,8 @@ We also highly recommend that you familiarize yourself with these resources, the
 # Content
 - [Beginning](https://github.com/Brov3r/Avrix/wiki/Beginning)
 - [Using events](https://github.com/Brov3r/Avrix/wiki/Using-events)
+- [Patches](https://github.com/Brov3r/Avrix/wiki/Patches)
 - [Console/Server commands](https://github.com/Brov3r/Avrix/wiki/Console-Server-commands)
 - [Configuration files](https://github.com/Brov3r/Avrix/wiki/Configuration-files)
-- [Services](./Services.md)
-- [Compilation](./Compilation.md)
+- [Services](https://github.com/Brov3r/Avrix/wiki/Services)
+- [Compilation](https://github.com/Brov3r/Avrix/wiki/Compilation)
