@@ -36,7 +36,7 @@ public class PatchGameServer extends ClassTransformer {
 }
 ```
 
-Теперь его необходимо зарегистрировать. Это можно сделать указав путь в `metadata.yml`:
+Now it needs to be registered. This can be done by specifying the path to `metadata.yml`:
 ```yaml
 name: "Example plugin"
 id: "example-plugin"
@@ -57,7 +57,7 @@ dependencies:
 
 Now, when the server is loaded, before the main initialization of the plugin, all patches specified in `patches` in `metadata.yml` will be applied. In our case, when initializing the server, a message will be displayed: `Inject from example plugin!`
 
-## Больше о модификациях
+## More about modifications
 
 Any modification of the class occurs in the `public void modify Class()` method, which is redefined from the abstract parent. To modify the methods, you need to get the `ModifierBuilder` by calling the `getModifierBuilder` method. 
 
