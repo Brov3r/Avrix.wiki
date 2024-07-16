@@ -1,6 +1,6 @@
 # Start server
 
-To start the server, you need to pre-install [JDK 17 or higher](https://www.oracle.com/java/technologies/downloads/). Without it, the server or the game will not be able to start properly.
+To start the server, you need to pre-install [JDK 17 or higher](https://www.oracle.com/java/technologies/downloads/). Without it, the server will not be able to start properly.
 
 Each launch takes place through startup scripts: `.bat` (Windows) and `.sh` (Linux). You can download them on the [releases page](https://github.com/Brov3r/Avrix/releases )
 
