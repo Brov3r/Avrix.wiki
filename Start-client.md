@@ -7,6 +7,6 @@ Currently, there are two types of game launch: via `.bat` with the terminal and 
 The use of executable files is especially recommended when playing through Steam, since without them you will not be able to launch the game with the loader. When using them, the terminal will not open, all errors (if JDK is not installed, folders are not found, etc.) will be output via `Popup` messages.
 
 > [!NOTE]
-> Executable files `.exe` are compiled using [B2E](https://github.com/tokyoneon/B2E ) from the `.bat` scripts.
+> Executable files `.exe` are compiled using [AvrixLauncher](https://github.com/Brov3r/Avrix/tree/main/client-launcher).
 >
 > Sometimes the antivirus may swear at this launcher.
