@@ -131,7 +131,7 @@ where:
 
 `patches` - a list of patches (they make changes to game files). Extends the `ClassTransformer` class from the Avrix package.
 
-`dependencies` - list of project dependencies. Specifying `project-zomboid` and `flux-loader` is mandatory. Possible conditions `>=`, `<=`, `<`, `>`, `=`.
+`dependencies` - list of project dependencies. Specifying `project-zomboid` and `avrix-loader` is mandatory. Possible conditions `>=`, `<=`, `<`, `>`, `=`.
 
 > [!NOTE]
 > To get metadata from the plugin, you can call the `getMetadata()` method
