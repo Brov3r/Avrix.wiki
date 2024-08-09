@@ -10,7 +10,6 @@ To create a command, you need to create a separate class, in our case `Example`,
 @CommandName("example")
 @CommandAccessLevel(AccessLevel.NONE) // You don't have to set the value, by default AccessLevel.NONE
 @CommandExecutionScope(CommandScope.CHAT) // You don't have to set the value, by default CommandScope.BOTH
-@CommandChatReturn("Return text") // You don't have to set the value, by default is empty
 @CommandDescription("Command description")
 public class ExampleCommand extends Command {
     /**
@@ -20,8 +19,9 @@ public class ExampleCommand extends Command {
      * @param args             arguments of the received command
      */
     @Override
-    public void onInvoke(UdpConnection playerConnection, String[] args) {
+    public String onInvoke(UdpConnection playerConnection, String[] args) {
         System.out.println("[###] Example command. Args: " + Arrays.toString(args));
+        return "Chat text return!";
     }
 }
 ```
@@ -30,8 +30,6 @@ public class ExampleCommand extends Command {
 `CommandAccessLevel` - required access level of the caller, selection from enum `AccessLevel`.
 
 `CommandExecutionScope` - the place where the command should be executed server console/chat, selection from the `CommandScope` enum.
-
-`CommandChatReturn` - the text that the command will display to the calling party in the chat upon successful execution, can be left empty.
 
 `CommandDescription` - description of the command, what it does.
 
