@@ -10,7 +10,7 @@ You should keep in mind that each plugin is loaded "in isolation", but all class
 
 ## Creating a Project
 ### Create build.gradle
-You can start from scratch or based on [example plugin](https://github.com/Brov3r/Avrix/tree/main/example-plugin). Here we will only describe creating a project from scratch. 
+You can start from scratch or based on [example plugin](https://github.com/Brov3r/Avrix/tree/main/examples). Here we will only describe creating a project from scratch. 
 
 To do this, you need to create a new Java project in your IDE. **Important**, it must be based on `JDK 17`, you can download it [here](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html), since Project Zomboid is written specifically on this version and otherwise your plugin simply will not run. We recommend using `Gradle` as a builder, for example [version 8.5](https://gradle.org/releases/).
 
