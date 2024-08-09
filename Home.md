@@ -2,7 +2,7 @@
 
 Writing mods for any game can be a challenging task for beginners, especially without proper documentation. If you decide to start expanding the capabilities of Project Zomboid, we will try to help you with this. First of all, we recommend reading [the basics](https://github.com/cocolabs/pz-modding-guide#writing-code) on writing modifications.
 
-Avrix provides many more features than it might seem at first glance. You can familiarize yourself with all internal processes through the source code, and you can find [example plugin](https://github.com/Brov3r/Avrix/tree/main/example-plugin) in the github repository.
+Avrix provides many more features than it might seem at first glance. You can familiarize yourself with all internal processes through the source code, and you can find [example plugin](https://github.com/Brov3r/Avrix/tree/main/examples) in the github repository.
 
 > [!NOTE]
 > Avrix has a custom `TinyLog2` logging system. All log files are stored in the `{rootGameFolder}/avrix/logs` path
