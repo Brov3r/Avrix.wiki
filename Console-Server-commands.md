@@ -20,8 +20,7 @@ public class ExampleCommand extends Command {
      */
     @Override
     public String onInvoke(UdpConnection playerConnection, String[] args) {
-        System.out.println("[###] Example command. Args: " + Arrays.toString(args));
-        return "Chat text return!";
+        return "[###] Test command. Args: " + Arrays.toString(args);
     }
 }
 ```
