@@ -4,6 +4,9 @@ Writing mods for any game can be a challenging task for beginners, especially wi
 
 Avrix provides many more features than it might seem at first glance. You can familiarize yourself with all internal processes through the source code, and you can find [example plugin](https://github.com/Brov3r/Avrix/tree/main/example-plugin) in the github repository.
 
+> [!NOTE]
+> Avrix has a custom `TinyLog2` logging system. All log files are stored in the `{rootGameFolder}/avrix/logs` path
+
 We also highly recommend that you familiarize yourself with these resources, they will greatly help you understand the logic of the game:
 -   [Project Zomboid Java Doc](https://zomboid-javadoc.com/)
 -   [Project Zomboid Events](https://pzwiki.net/wiki/Lua_Events)
