@@ -17,6 +17,7 @@ We also highly recommend that you familiarize yourself with these resources, the
 - [Console/Server commands](https://github.com/Brov3r/Avrix/wiki/Console-Server-commands)
 - [Configuration files](https://github.com/Brov3r/Avrix/wiki/Configuration-files)
 - [Services](https://github.com/Brov3r/Avrix/wiki/Services)
+- [UI, Font and HUD](https://github.com/Brov3r/Avrix/wiki/UI,-Font-and-HUD)
 - [Compilation](https://github.com/Brov3r/Avrix/wiki/Compilation)
 - [Start server](https://github.com/Brov3r/Avrix/wiki/Start-server)
 - [Start client](https://github.com/Brov3r/Avrix/wiki/Start-client)
