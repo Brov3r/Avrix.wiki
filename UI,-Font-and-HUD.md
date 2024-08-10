@@ -88,7 +88,7 @@ public class HUDHandler extends OnPreWidgetDrawEvent {
         float x = 120 + AMPLITUDE * (float) Math.cos(phase);
 
 
-        NanoDrawer.drawImage(WidgetManagerInitHandler.testImageID, 10, (int) y, 100, 100, 1); // Rendering an earlier uploaded image
+        NanoDrawer.drawImage(WidgetManagerInitHandler.localImageID, 10, (int) y, 100, 100, 1); // Rendering an earlier uploaded image
         NanoDrawer.drawImage(WidgetManagerInitHandler.urlImageID, (int) x, (int) y, 100, 100, 1); // Rendering an earlier uploaded image
     }
 }
