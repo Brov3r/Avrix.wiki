@@ -18,8 +18,7 @@ By default, Avrix contains several [default fonts](https://github.com/Brov3r/Avr
  * Handle widget manager init
  */
 public class WidgetManagerInitHandler extends OnWidgetManagerInitEvent {
-    public static int localImageID = -1;
-    public static int urlImageID = -1;
+    public static File jarCoreFile;
 
     /**
      * Called Event Handling Method
@@ -30,11 +29,8 @@ public class WidgetManagerInitHandler extends OnWidgetManagerInitEvent {
     public void handleEvent(NanoContext context) {
         // Load custom font and image
         try {
-            File coreJarFile = new File(Main.class.getProtectionDomain().getCodeSource().getLocation().toURI());
-            NanoFont.createFont("Endeavourforever", coreJarFile.getPath(), "media/Endeavourforever.ttf"); 
-
-            localImageID = NanoImage.loadImage(coreJarFile.getAbsolutePath(), "media/image_test.jpg");
-            urlImageID = NanoImage.loadImage("https://avatarko.ru/img/kartinka/2/zhivotnye_kot_1990.jpg");
+            jarCoreFile = new File(Main.class.getProtectionDomain().getCodeSource().getLocation().toURI());
+            NanoFont.createFont("Endeavourforever", jarCoreFile.getPath(), "media/Endeavourforever.ttf");
         } catch (Exception e) {
             System.out.println("[!] Failed to load resources: " + e.getMessage());
         }
@@ -88,8 +84,8 @@ public class HUDHandler extends OnPreWidgetDrawEvent {
         float x = 120 + AMPLITUDE * (float) Math.cos(phase);
 
 
-        NanoDrawer.drawImage(WidgetManagerInitHandler.localImageID, 10, (int) y, 100, 100, 1); // Rendering an earlier uploaded image
-        NanoDrawer.drawImage(WidgetManagerInitHandler.urlImageID, (int) x, (int) y, 100, 100, 1); // Rendering an earlier uploaded image
+        NanoDrawer.drawImage(NanoImage.loadImage(WidgetManagerInitHandler.jarCoreFile.getAbsolutePath(), "media/image_test.jpg"), 10, (int) y, 100, 100, 1); // Rendering an earlier uploaded image
+        NanoDrawer.drawImage(NanoImage.loadImage("https://gas-kvas.com/uploads/posts/2023-02/1675462147_gas-kvas-com-p-fonovii-risunok-2k-2.jpg"), (int) x, (int) y, 100, 100, 1); // Rendering an earlier uploaded image
     }
 }
 ```
