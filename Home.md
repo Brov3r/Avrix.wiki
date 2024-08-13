@@ -1,4 +1,4 @@
-# Wiki (Relevant on v1.5.0+)
+# Wiki (Relevant on v1.5.X)
 
 Writing mods for any game can be a challenging task for beginners, especially without proper documentation. If you decide to start expanding the capabilities of Project Zomboid, we will try to help you with this. First of all, we recommend reading [the basics](https://github.com/cocolabs/pz-modding-guide#writing-code) on writing modifications.
 
