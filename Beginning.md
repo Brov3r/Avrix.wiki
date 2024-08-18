@@ -184,7 +184,7 @@ public class Main extends Plugin {
      * Implementing classes should override this method to provide the initialization logic.
      */
     @Override
-    public void onInitialize() {
+    public void onInitialize() {}
 }
 ```
 
